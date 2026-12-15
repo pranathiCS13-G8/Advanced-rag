@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Virtual environment
+.venv/
+venv/
+genai_env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+
+# Logs
+*.log
